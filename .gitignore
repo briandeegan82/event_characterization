@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+results/*.csv
+results/*.png
+results/activation_sequence/*.png

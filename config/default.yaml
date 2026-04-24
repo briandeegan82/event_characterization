@@ -1,0 +1,62 @@
+sensor:
+  width: 240
+  height: 180
+  patch_size: 60
+  dead_pixel_fraction: 0.015
+  threshold_mismatch_sigma: 0.20
+  on_threshold_mean: 0.20
+  off_threshold_mean: 0.20
+  threshold_sigma_log: 0.25
+  refractory_sigma_log: 0.20
+
+latency:
+  min_latency_us: 3.0
+  mean_latency_us: 120.0
+  sigma_log: 0.45
+  contrast: 1.0
+  illuminance: 1.0
+  contrast_exponent: 0.60
+  illuminance_exponent: 0.35
+  off_mean_scale: 1.0
+
+noise:
+  ba_on_rate_hz: 1.5
+  ba_off_rate_hz: 1.5
+  hot_pixel_fraction: 0.005
+  hot_pixel_rate_hz: 25.0
+  ba_illumination_exponent: 0.25
+  ba_rate_sigma_log: 0.35
+  ba_temporal_corr: 0.15
+
+protocol:
+  integration_times_us:
+    - 2
+    - 3
+    - 5
+    - 8
+    - 12
+    - 20
+    - 35
+    - 60
+    - 100
+    - 180
+    - 320
+    - 560
+    - 1000
+    - 1800
+    - 3200
+    - 5600
+    - 10000
+    - 18000
+    - 32000
+    - 56000
+  repeats: 40
+  seed: 7
+  step_off_time_us: 500
+  stimulus_rise_time_us: 50
+  stimulus_fall_time_us: 50
+  optical_blur_sigma_px: 1.0
+  refractory_period_us: 120
+  resample_each_repeat: false
+  event_model: first_event
+  adaptation_tau_us: 0
